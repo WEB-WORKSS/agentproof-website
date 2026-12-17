@@ -1,0 +1,20 @@
+{
+  "_readme": "Single source of truth for company facts. Every page, the metadata and the structured data read from here. Leave a field empty and the build leaves that content off the site instead of inventing it.",
+
+  "name": "Tilltrace",
+  "domain": "tilltrace.site",
+  "email": "hello@tilltrace.site",
+  "foundedYear": 2026,
+
+  "legalName": "",
+  "registrationCountry": "",
+  "address": "",
+  "firstMarket": "Nigeria",
+
+  "founders": [],
+
+  "companyLinkedin": "",
+
+  "formEndpoint": "",
+  "_formEndpointNote": "Optional HTTPS endpoint that accepts the contact form as JSON (see infra/contact-form). Leave empty and the form opens a pre-filled email to the address above."
+}

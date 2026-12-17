@@ -1,0 +1,47 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Renders src/assets/img/og-image.png (1200x630) with a headless browser. See README. Figures match the demo's fictional sample bank at default settings. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Manrope:wght@500;600;700&family=Roboto+Mono:wght@500;600&display=swap">
+<style>
+  html,body{margin:0;width:1200px;height:630px;overflow:hidden}
+  body{background:#f4f5f9;font-family:"Manrope",sans-serif;color:#14173a;position:relative}
+  .slab{position:absolute;right:0;top:0;width:540px;height:630px;background:#14173a;border-radius:48px 0 0 48px;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:22px 22px}
+  .wrap{position:absolute;left:72px;top:56px;width:570px}
+  .brand{display:flex;align-items:center;gap:14px;font:700 40px/1 "Space Grotesk",sans-serif;letter-spacing:-.03em}
+  .brand b{color:#3b4cca;font-weight:700}
+  h1{font:700 64px/1.04 "Space Grotesk",sans-serif;letter-spacing:-.04em;margin:42px 0 24px}
+  h1 em{color:#3b4cca;font-style:normal}
+  p{font-size:23px;line-height:1.4;color:#2e3356;margin:0}
+  .pill{position:absolute;left:72px;bottom:54px;background:#fff;border:1px solid #dadded;border-radius:10px;padding:12px 22px;font-weight:600;font-size:19px;display:flex;align-items:center;gap:12px}
+  .pill i{width:12px;height:12px;border-radius:50%;background:#22c3a6;box-shadow:0 0 0 5px #dcf6f0}
+  .card{position:absolute;right:56px;top:58px;width:440px;background:#fff;border-radius:18px;padding:20px 22px;box-shadow:0 30px 60px -24px rgba(0,0,0,.6)}
+  .t{display:flex;justify-content:space-between;align-items:center;font-size:15px;color:#5d6383;margin-bottom:14px}
+  .tag{background:#14173a;color:#7ee8d3;border-radius:6px;padding:5px 9px;font:500 12px "Roboto Mono",monospace;letter-spacing:.06em}
+  .counts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+  .counts div{background:#f4f5f9;border-radius:8px;padding:10px}
+  .counts b{display:block;font:600 22px/1 "Roboto Mono",monospace;margin-bottom:5px}
+  .counts span{font-size:13px;color:#5d6383}
+  .c-g b{color:#3b4cca}.c-f b{color:#b42318}.c-r b{color:#b42318}
+  .r{display:grid;grid-template-columns:1fr auto auto;gap:12px;align-items:center;padding:8px 10px;border-radius:8px;background:#f4f5f9;margin-top:6px}
+  .r b{display:block;font-size:16px}.r small{color:#5d6383;font-size:13px}
+  .r .n{font:600 15px "Roboto Mono",monospace}
+  .v{font:600 11px "Roboto Mono",monospace;letter-spacing:.05em;padding:4px 8px;border-radius:6px}
+  .ok{background:#dcf2e6;color:#0f5a39}.un{background:#fde2df;color:#7d1a12}.rv{background:#f9eed3;color:#5a3d06}.ur{background:#b42318;color:#fff}
+</style></head>
+<body>
+  <div class="slab"></div>
+  <div class="wrap">
+    <div class="brand"><svg width="50" height="50" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#14173a"/><rect x="9.5" y="4.5" width="13" height="21" rx="3" fill="none" stroke="#aab4ff" stroke-width="1.8"/><rect x="12.3" y="7.8" width="7.4" height="4.6" rx="1" fill="#aab4ff"/><path d="M3.5 21h6.2l2-3.2 3 5.4 2.6-3.6h11.2" fill="none" stroke="#2ec4a6" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Till<b>trace</b></span></div>
+    <h1>Every agent return, <em>checked before the regulator sees it.</em></h1>
+    <p>CBN limit, location and exclusivity checks for every POS agent, with the monthly return drafted for review.</p>
+  </div>
+  <div class="pill"><i></i>In development &middot; pilot partners wanted</div>
+  <div class="card">
+    <div class="t"><span>Larkstone Microfinance Bank &middot; Nov 2026</span><span class="tag">DEMO DATA</span></div>
+    <div class="counts"><div class="c-g"><b>9</b><span>flags to review</span></div><div class="c-f"><b>4</b><span>agents with a rule breach</span></div><div class="c-r"><b>1</b><span>to suspend now</span></div></div>
+    <div class="r"><div><b>Tolu Express</b><small>Abeokuta &middot; fraud report</small></div><span class="n">&#8358;13.13m</span><span class="v ur">SUSPEND NOW</span></div>
+    <div class="r"><div><b>Chuks Phones &amp; POS</b><small>Onitsha &middot; agent daily limit</small></div><span class="n">&#8358;27.24m</span><span class="v un">RULE BREACH</span></div>
+    <div class="r"><div><b>Halima Point</b><small>Kano &middot; just under the limit</small></div><span class="n">&#8358;31.54m</span><span class="v rv">REVIEW</span></div>
+    <div class="r"><div><b>Bisi Stores</b><small>Ikorodu &middot; no flags</small></div><span class="n">&#8358;15.68m</span><span class="v ok">NO FLAGS</span></div>
+  </div>
+</body></html>
