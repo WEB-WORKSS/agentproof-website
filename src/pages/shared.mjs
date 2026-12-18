@@ -1,6 +1,6 @@
 // Published figures and rules used on the site. Each was checked against the linked page
 // on 17 Dec 2026. They describe Nigeria's POS agent market and the CBN's rules as reported,
-// not Tilltrace's results.
+// not Agentproof's results.
 
 export const URLS = {
   businesspost: 'https://businesspost.ng/banking/cbn-limits-pos-agents-daily-transactions-to-n1-2m-customers-to-n100000/',
@@ -21,6 +21,6 @@ export const SUSPEND = {
   source: 'LawPavilion, Dec 2025', url: URLS.lawpavilion
 };
 
-export const RULES_NOTE = 'Limits and deadlines are as reported in October 2025. The CBN may revise them; Tilltrace will keep a dated table of the rules it checks, and you should confirm current rules with the CBN circulars themselves.';
+export const RULES_NOTE = 'Limits and deadlines are as reported in October 2025. The CBN may revise them; Agentproof will keep a dated table of the rules it checks, and you should confirm current rules with the CBN circulars themselves.';
 
-export const SOURCE_NOTE = 'These figures describe Nigeria\'s POS agent market and the CBN\'s rules as reported between 2025 and 2026. They are not results achieved by Tilltrace, which has no customers yet.';
+export const SOURCE_NOTE = 'These figures describe Nigeria\'s POS agent market and the CBN\'s rules as reported between 2025 and 2026. They are not results achieved by Agentproof, which has no customers yet.';

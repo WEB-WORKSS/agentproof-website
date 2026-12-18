@@ -1,4 +1,4 @@
-// Shared layout, icons and product visuals for the Tilltrace site build.
+// Shared layout, icons and product visuals for the Agentproof site build.
 import { DEFAULTS, AGENTS, MONTH, DAYS, PRINCIPAL, DUE, agentById, days, totals, flags, status, statusChip, returnDraft, caseFor, letter, ngn, ngnFull, dayChart, flagList, fileList, locationTable, returnTable } from './assets/js/model.js';
 
 export const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -39,12 +39,12 @@ const P = {
 };
 export const icon = (n, cls = '') => `<svg class="${cls}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${P[n] || ''}</svg>`;
 
-/* ---------------- Logo: a POS terminal with a trace line running through it ---------------- */
-export const LOGO_SVG = '<rect width="32" height="32" rx="8" fill="#14173a"/><rect x="9.5" y="4.5" width="13" height="21" rx="3" fill="none" stroke="#aab4ff" stroke-width="1.8"/><rect x="12.3" y="7.8" width="7.4" height="4.6" rx="1" fill="#aab4ff"/><path d="M3.5 21h6.2l2-3.2 3 5.4 2.6-3.6h11.2" fill="none" stroke="#2ec4a6" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>';
+/* ---------------- Logo: a POS terminal with a check badge ---------------- */
+export const LOGO_SVG = '<rect width="32" height="32" rx="8" fill="#14173a"/><rect x="6.5" y="4.5" width="13" height="21" rx="3" fill="none" stroke="#aab4ff" stroke-width="1.8"/><rect x="9.3" y="7.8" width="7.4" height="4.6" rx="1" fill="#aab4ff"/><circle cx="22.4" cy="22.4" r="6.6" fill="#2ec4a6" stroke="#14173a" stroke-width="1.8"/><path d="M19.4 22.5l2.1 2.1 3.9-4.1" fill="none" stroke="#14173a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>';
 export function logoMark(size = 32) {
   return `<svg width="${size}" height="${size}" viewBox="0 0 32 32" aria-hidden="true" focusable="false">${LOGO_SVG}</svg>`;
 }
-const wordmark = '<span class="wordmark">Till<b>trace</b></span>';
+const wordmark = '<span class="wordmark">Agent<b>proof</b></span>';
 
 /* ---------------- Badges & chips ---------------- */
 const B = { now: ['badge-now', 'Available now'], dev: ['badge-dev', 'In development'], roadmap: ['badge-roadmap', 'Roadmap'], proposed: ['badge-proposed', 'Proposed'], sample: ['badge-sample', 'Sample data'] };
@@ -124,7 +124,7 @@ export function layout(c, p) {
     ...(c.legalName ? { legalName: c.legalName } : {}),
     url: site + '/', logo: site + '/assets/img/logo-mark.svg', email: c.email, foundingDate: String(c.foundedYear),
     slogan: "Every agent return, checked before the regulator sees it.",
-    description: "Tilltrace is building compliance software for Nigerian banks, microfinance banks and payment providers that run POS agent networks. It reads agent transaction exports and agent documents, checks every agent against the CBN's agent banking rules, flags limit breaches, location drift and suspicious patterns, and drafts the monthly return and case files for the compliance team to review.",
+    description: "Agentproof is building compliance software for Nigerian banks, microfinance banks and payment providers that run POS agent networks. It reads agent transaction exports and agent documents, checks every agent against the CBN's agent banking rules, flags limit breaches, location drift and suspicious patterns, and drafts the monthly return and case files for the compliance team to review.",
     ...(c.founders.length ? { founder: c.founders.map((f) => ({ '@type': 'Person', name: f.name, jobTitle: f.title, ...(f.linkedin ? { sameAs: [f.linkedin] } : {}) })) } : {}),
     ...(c.address ? { address: c.address } : {}),
     ...(c.companyLinkedin ? { sameAs: [c.companyLinkedin] } : {}),

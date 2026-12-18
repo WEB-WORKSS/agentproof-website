@@ -1,4 +1,4 @@
-/* Tilltrace design system
+/* Agentproof design system
    A compliance desk at night: cool paper backgrounds, deep indigo panels ruled
    like a ledger, an indigo primary and a mint "cleared" accent. A technical
    grotesk for headlines, a clean sans for text, and a monospace for every
@@ -531,7 +531,7 @@ td.num, th.num { text-align: right; }
 .checklist li.w::before { content: "…"; color: var(--muted); }
 .checklist b svg { display: inline-block; width: 14px; height: 14px; vertical-align: -2px; color: var(--clay); }
 
-/* Tilltrace visuals: agent cards, daily charts against the limit, flags, returns and case files */
+/* Agentproof visuals: agent cards, daily charts against the limit, flags, returns and case files */
 .site-head { display: flex; gap: 12px; align-items: center; margin-bottom: 12px; }
 .site-head > div { min-width: 0; }
 .site-head b { display: block; font-size: 14px; line-height: 1.3; overflow-wrap: anywhere; }

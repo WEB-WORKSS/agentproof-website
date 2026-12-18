@@ -1,4 +1,4 @@
-/* Tilltrace demo */
+/* Agentproof demo */
 .demo-hero { border-bottom: 0; padding-bottom: 24px; }
 .demo-section { padding: 8px 0 64px; }
 .demo-note { display: flex; gap: 12px; align-items: flex-start; padding: 14px 18px; border-radius: var(--r); background: var(--clay-deep); background-image: var(--rule); background-size: 22px 22px; color: #e2e8f0; font-size: .92rem; margin-bottom: 20px; }

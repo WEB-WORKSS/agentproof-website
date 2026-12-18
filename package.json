@@ -1,9 +1,9 @@
 {
-  "name": "tilltrace-site",
+  "name": "agentproof-site",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Public website and in-browser demo for Tilltrace",
+  "description": "Public website and in-browser demo for Agentproof",
   "scripts": {
     "build": "node build.mjs",
     "preview": "node serve.mjs 4334"

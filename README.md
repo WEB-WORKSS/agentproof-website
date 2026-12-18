@@ -1,4 +1,4 @@
-# Tilltrace website
+# Agentproof website
 
 A static multi-page site, plus an in-browser demo that checks nine fictional POS agents in Nigeria against the CBN's agent rules and drafts the monthly return. There is no framework and there are no dependencies. The build needs Node 18 or later.
 
@@ -15,7 +15,7 @@ npm run preview   # serves dist/ at http://localhost:4334 with clean URLs and th
 | `src/pages/*.mjs` | One file per route. The published rules and figures, with their sources, are in `src/pages/shared.mjs`. |
 | `src/lib.mjs` | The layout (head, SEO, JSON-LD, header, footer), icons, logo and product visuals. |
 | `src/assets/js/model.js` | The sample data and checks: a fictional microfinance bank (Larkstone Microfinance Bank) with nine agents (A01 to A09), one month (November 2026) of generated daily transactions and terminal locations, the rule checks (agent limit, customer limit, location, one principal, suspension after a fraud report), the pattern checks (just under the limit, volume jump), the agent file check, the monthly return draft, case files and the letter template. It is shared by the build (for the page visuals) and the demo. No bank system is connected, no document is read and no AI runs. |
-| `src/assets/js/demo.js` | The `/demo` app, with four views:<ul><li>agents (`#/agents`): all nine agents with status, plus settings (agent daily limit, customer daily limit, "just under" band, location radius)</li><li>one agent (`#/agent/A01` to `#/agent/A09`): daily chart against the limit, terminal location, agent file, and flags to confirm or clear with a reason</li><li>monthly return (`#/return`): the draft built from confirmed flags; it can be marked ready only when every flag has a decision, and nothing is filed</li><li>case files (`#/cases`): the evidence and a drafted letter to the agent for each confirmed flag; mark as issued (nothing is sent), close or delete</li></ul>State is kept in `localStorage` under `tilltrace-demo-v1`. |
+| `src/assets/js/demo.js` | The `/demo` app, with four views:<ul><li>agents (`#/agents`): all nine agents with status, plus settings (agent daily limit, customer daily limit, "just under" band, location radius)</li><li>one agent (`#/agent/A01` to `#/agent/A09`): daily chart against the limit, terminal location, agent file, and flags to confirm or clear with a reason</li><li>monthly return (`#/return`): the draft built from confirmed flags; it can be marked ready only when every flag has a decision, and nothing is filed</li><li>case files (`#/cases`): the evidence and a drafted letter to the agent for each confirmed flag; mark as issued (nothing is sent), close or delete</li></ul>State is kept in `localStorage` under `agentproof-demo-v1`. |
 | `src/assets/css/` | `site.css` (the design system) and `demo.css`. |
 | `infra/contact-form/` | An optional AWS Lambda + Amazon SES handler for the contact form. |
 | `tools/og.html` | The source for `og-image.png` (1200×630). |

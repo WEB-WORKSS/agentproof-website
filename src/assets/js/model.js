@@ -1,4 +1,4 @@
-// Tilltrace sample data and checks, shared by the build (page visuals) and the in-browser demo.
+// Agentproof sample data and checks, shared by the build (page visuals) and the in-browser demo.
 // Everything here is fictional: the principal, its agents, terminals, transactions, reports and
 // documents. The limits are sample values based on the CBN's October 2025 circular as reported
 // by Business Post; they are not legal advice and may have changed. Nothing is uploaded, read or
@@ -82,7 +82,7 @@ export const statusChip = (k) => `<span class="verdict ${STATUS[k][0]}">${STATUS
 const day = (d) => `${d} Nov`;
 const dayList = (xs) => xs.map((x) => x.d).join(', ');
 const CIRC = 'CBN circular, October 2025, as reported';
-const PATTERN = 'Tilltrace pattern check, not a CBN rule';
+const PATTERN = 'Agentproof pattern check, not a CBN rule';
 
 export function flags(a, s) {
   const ds = days(a), out = [];

@@ -1,4 +1,4 @@
-// Build the static Tilltrace site into ./dist
+// Build the static Agentproof site into ./dist
 // Usage: node build.mjs
 import fs from 'node:fs';
 import path from 'node:path';

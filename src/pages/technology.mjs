@@ -48,7 +48,7 @@ export default (c) => ({
     <figure class="arch">
       <svg viewBox="0 0 980 520" role="img" aria-labelledby="arch-t arch-d" font-family="Manrope, sans-serif">
         <title id="arch-t">Proposed ${esc(c.name)} architecture on AWS</title>
-        <desc id="arch-d">Compliance teams upload agent transaction exports, terminal locations and agent documents through the web app, and later core banking and terminal systems send data directly, all through Amazon API Gateway with sign-in through Amazon Cognito. AWS Lambda runs the rule and pattern checks against a dated table of CBN rules kept by Tilltrace. Lambda uses Amazon Textract to read agent documents and Amazon Bedrock to explain flags and draft the return and letters. Exports, documents and case files are stored in Amazon S3, encrypted with AWS KMS, and agents, rules, flags and decisions are kept in Amazon DynamoDB. Amazon EventBridge Scheduler runs scheduled checks and Amazon SES sends alerts and reminders. CloudWatch and CloudTrail provide monitoring and audit. The return is filed by the institution, not by Tilltrace.</desc>
+        <desc id="arch-d">Compliance teams upload agent transaction exports, terminal locations and agent documents through the web app, and later core banking and terminal systems send data directly, all through Amazon API Gateway with sign-in through Amazon Cognito. AWS Lambda runs the rule and pattern checks against a dated table of CBN rules kept by Agentproof. Lambda uses Amazon Textract to read agent documents and Amazon Bedrock to explain flags and draft the return and letters. Exports, documents and case files are stored in Amazon S3, encrypted with AWS KMS, and agents, rules, flags and decisions are kept in Amazon DynamoDB. Amazon EventBridge Scheduler runs scheduled checks and Amazon SES sends alerts and reminders. CloudWatch and CloudTrail provide monitoring and audit. The return is filed by the institution, not by Agentproof.</desc>
         <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#5d6383"/></marker></defs>
         <g fill="#fff" stroke="#c0c5dc" stroke-width="1.5">
           <rect x="20" y="40" width="160" height="66" rx="10"/><rect x="20" y="150" width="160" height="66" rx="10"/><rect x="20" y="260" width="160" height="66" rx="10" stroke-dasharray="5 4"/><rect x="20" y="380" width="160" height="66" rx="10" fill="#e6f7f3"/>
@@ -95,7 +95,7 @@ export default (c) => ({
           <path d="M510 398 L510 218"/>
           <path d="M20 80 C4 80 4 413 18 413" stroke-dasharray="2 4"/>
         </g>
-        <g fill="#3b4cca" font-size="11" font-weight="700"><text x="20" y="500">All services: Proposed · Shaded: kept by Tilltrace or outside it · Dashed: future connection · Region to be confirmed</text></g>
+        <g fill="#3b4cca" font-size="11" font-weight="700"><text x="20" y="500">All services: Proposed · Shaded: kept by Agentproof or outside it · Dashed: future connection · Region to be confirmed</text></g>
       </svg>
     </figure>
   </div>

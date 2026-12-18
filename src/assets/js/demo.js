@@ -1,8 +1,8 @@
-// Tilltrace in-browser demo. Runs entirely on sample data from model.js.
+// Agentproof in-browser demo. Runs entirely on sample data from model.js.
 // Nothing is fetched, read, analysed, filed or sent. State lives in localStorage only.
 import { DEFAULTS, AGENTS, MONTH, DAYS, PRINCIPAL, DUE, agentById, days, totals, flags, STATUS, statusChip, returnDraft, caseFor, letter, ngn, ngnFull, dayChart, fileList, locationTable, returnTable } from './model.js';
 
-const KEY = 'tilltrace-demo-v1';
+const KEY = 'agentproof-demo-v1';
 const app = document.getElementById('demo-app');
 const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const sv = (p) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${p}</svg>`;

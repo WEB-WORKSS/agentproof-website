@@ -1,6 +1,6 @@
-# Tilltrace website: handoff
+# Agentproof website: handoff
 
-This site was built from the business concept titled *Agentproof* (dated 14 Dec 2026). The concept itself says the name Agentproof is already used by AI-agent security products and proposes **Tilltrace** as the working name, so the site uses Tilltrace. The items below each need a real fact, a decision or a check before the site goes live or before you apply to AWS Activate.
+This site was built from the business concept titled *Agentproof* (dated 14 Dec 2026) and uses that name, as you asked. The items below each need a real fact, a decision or a check before the site goes live or before you apply to AWS Activate.
 
 ## 1. Must confirm before publishing
 
@@ -9,16 +9,16 @@ Change these in `src/config.json`, then run `node build.mjs`.
 | Item | Current value | Why it matters |
 |---|---|---|
 | **Founders** | none yet | Not given yet. Until founders are added, the home page and About (`#team`) show only the company email, and no person is named anywhere. Add each founder's name and title (and optionally a LinkedIn URL, photo and short bio). |
-| **Name** | Tilltrace | The concept rejected *Agentproof* (taken by AI-agent security products) and *ReturnProof*. A trademark and company-name check on Tilltrace is still advisable. |
-| **Domain** | `tilltrace.site` | A registrar check on 17 Dec 2026 showed `tilltrace.site`, `gettilltrace.site` and `tilltracehq.site` all **available** at US$1.98 for the first year. `tilltrace.site` is a working value and has **not been bought**. Buy it, or give me the domain you will use. It should match the email on your AWS application. |
-| **Business email** | `hello@tilltrace.site` | A working value only. It must be a real mailbox on that domain. |
+| **Name** | Agentproof | The concept itself warns that the name Agentproof is already used by AI-agent security products, and it suggested *Tilltrace* instead. You chose to keep Agentproof. Do a trademark and company-name check (CAC search, and a search for the name in software) before you register the company or apply to AWS Activate. |
+| **Domain** | `agentproof.site` | A registrar check on 18 Dec 2026 showed `agentproof.site`, `getagentproof.site` and `useagentproof.site` all **available** at US$1.98 for the first year. `agentproof.site` is a working value and has **not been bought**. Buy it, or give me the domain you will use. It should match the email on your AWS application. |
+| **Business email** | `hello@agentproof.site` | A working value only. It must be a real mailbox on that domain. |
 | **Company LinkedIn** | none | None was verified, so none is linked. Add the URL once the page exists. |
 | **Legal entity and country** | none | These are shown once provided. Until a country is set, the Terms have no governing-law clause. |
 
 ## 2. Decisions and checks
 
 - **The rules may have changed (most important).** The limits and dates on the site come from reporting on the CBN's October 2025 circular: ₦1.2m a day per agent, ₦100,000 a day per customer, monthly reports by the 10th, and exclusivity and location rules from 1 April 2026. A June 2026 TechCabal headline suggested the CBN later gave POS agents "more room", but the article could not be opened to check what changed. **Confirm the current rules against the CBN's own circulars** before publishing. Every place the limits appear says they are "as reported in October 2025" and may have changed; the numbers live in `src/pages/shared.mjs` (text) and `DEFAULTS` in `src/assets/js/model.js` (demo).
-- **Not legal advice.** The site says Tilltrace checks rules an institution chooses to apply, that pattern flags are not findings of wrongdoing, and that the institution decides, suspends and files. The Terms have a section "Flags support your decisions; they are not legal advice". Have a lawyer review this, along with the Privacy Policy and the rest of the Terms.
+- **Not legal advice.** The site says Agentproof checks rules an institution chooses to apply, that pattern flags are not findings of wrongdoing, and that the institution decides, suspends and files. The Terms have a section "Flags support your decisions; they are not legal advice". Have a lawyer review this, along with the Privacy Policy and the rest of the Terms.
 - **Return format.** The demo shows a summary, not the CBN's official template, and says so. Confirm the real format with pilot partners.
 - **Bank requirements.** Banks may need outsourcing approvals, data residency or a private deployment. These are listed as open questions, not promises.
 - **Prices.** The site says **prices are not set**. Four plans are shown:
@@ -54,7 +54,7 @@ Change these in `src/config.json`, then run `node build.mjs`.
 
 ## 3. Content choices made for accuracy
 
-**Rules and figures used.** Each was checked against the linked page on 17 Dec 2026, and the site says they describe the market and the rules as reported, not Tilltrace:
+**Rules and figures used.** Each was checked against the linked page on 17 Dec 2026, and the site says they describe the market and the rules as reported, not Agentproof:
 
 - Agent limit **₦1.2m** a day and customer limit **₦100,000** a day; exclusivity and location rules effective **1 April 2026** (Business Post, Oct 2025).
 - Monthly reports on POS agents due by the **10th** of the following month; limits first introduced in December 2024 (Nairametrics, Oct 2025).
@@ -77,7 +77,7 @@ Change these in `src/config.json`, then run `node build.mjs`.
 
 Every page and all the metadata read from `config.json`. These facts are the same everywhere:
 
-- Tilltrace · www.tilltrace.site · hello@tilltrace.site
+- Agentproof · www.agentproof.site · hello@agentproof.site
 - founded 2026 · product in development · no customers · first market Nigeria
 - AWS services proposed only · prices not set · the institution decides and files
 
