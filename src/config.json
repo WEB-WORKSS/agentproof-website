@@ -11,7 +11,9 @@
   "address": "",
   "firstMarket": "Nigeria",
 
-  "founders": [],
+  "founders": [
+    { "name": "David Adeniyi", "title": "Founder & CEO", "linkedin": "", "photo": "", "bio": "" }
+  ],
 
   "companyLinkedin": "",
 
